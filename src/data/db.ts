@@ -44,7 +44,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
       ventajas: [],
       faqs: [
         {
-          pregunta: "¿Cuantas sesiones se necesitan para ver resultados?",
+          pregunta: "¿Cuántas sesiones se necesitan para ver resultados?",
           respuesta: "Los resultados son visibles desde el primer momento y habitualmente el objetivo se alcanza en una sola sesión clínica. El protocolo incluye una cita de seguimiento a los 14 días para valorar el resultado final una vez que el labio está completamente desinflamado."
         },
         {
@@ -421,7 +421,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
         },
         {
           pregunta: '¿Qué debo tener en cuenta antes de la sesión?',
-          respuesta: 'Para asegurar un procedimiento seguro y minimizar la aparición de pequeñas rojeces o hematomas, te recomendamos seguir estas pautas:\n\n• Evita medicamentos que afecten a la coagulación: No tomes antiinflamatorios (como ibuprofen o aspirina) ni suplementos de Omega 3 o Vitamina E durante los 3-5 días previos, a menos que sea por indicación médica.\n• No consumas bebidas alcohólicas en las 24 horas anteriores a tu cita.\n• Si tienes propensión a sufrir brotes de acné severo o infecciones cutáneas en la zona perioral, coméntanoslo antes de acudir.'
+          respuesta: 'Para asegurar un procedimiento seguro y minimizar la aparición de pequeñas rojeces o hematomas, te recomendamos seguir estas pautas:\n\n• Evita medicamentos que afecten a la coagulación: No tomes antiinflamatorios (como ibuprofeno o aspirina) ni suplementos de Omega 3 o Vitamina E durante los 3-5 días previos, a menos que sea por indicación médica.\n• No consumas bebidas alcohólicas en las 24 horas anteriores a tu cita.\n• Si tienes propensión a sufrir brotes de acné severo o infecciones cutáneas en la zona perioral, coméntanoslo antes de acudir.'
         },
         {
           pregunta: 'Cuidados post-tratamiento: ¿Qué hacer después de la sesión?',
@@ -433,7 +433,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
         },
         {
           pregunta: '¿Cuáles son las contraindicaciones?',
-          respuesta: 'Este procedimiento médico no se realizará o se pospondrá bajo los siguientes criterios:\n\n• Embarazo y lactancia.\n• Infecciones activas en la zona a tratar: Presencia de brotes de acné inflamatorio, herpes labial, dermatitis o heridas abiertas en el área nasogeniana.\n• Enfermedades autoinmunes graves o sistémicas que no estén controladas por su especialista.\n• Alergia documentada al ácido hialurónico o a los anestésicos locales (lidocaína).\n• Rellenos permanentes previos: No infilbramos ácido hialurónico en zonas donde existan antecedentes de materiales no reabsorbibles antiguos (como siliconas o biopolímeros).'
+          respuesta: 'Este procedimiento médico no se realizará o se pospondrá bajo los siguientes criterios:\n\n• Embarazo y lactancia.\n• Infecciones activas en la zona a tratar: Presencia de brotes de acné inflamatorio, herpes labial, dermatitis o heridas abiertas en el área nasogeniana.\n• Enfermedades autoinmunes graves o sistémicas que no estén controladas por su especialista.\n• Alergia documentada al ácido hialurónico o a los anestésicos locales (lidocaína).\n• Rellenos permanentes previos: No infiltramos ácido hialurónico en zonas donde existan antecedentes de materiales no reabsorbibles antiguos (como siliconas o biopolímeros).'
         }
       ],
       evidencia: [
@@ -1731,7 +1731,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
       { titulo: 'Sesiones', valor: '4 a 6 sesiones' }
     ],
     detalles: {
-      descripcion: 'Es un tratamiento médico-estético de digitalización celular y terapia biológica autóloga, diseñado para frenar la pérdida de cabello, potenciar el nacimiento de pelo nuevo y engrosar los folículos debilitados. Consiste en la aplicación intradérmica de una alta concentración de plaquetas obtenidas de la propia sangre del paciente, las cuales contienen factores de crecimiento.\n\nEl procedimiento se realiza de forma inmediata en la consulta: se extrae una pequeña muestra de sangre al paciente y se somete a un proceso de centrifugado médico. Esto permite separar las plaquetas del resto de los componentes sanguíneos. Al infiltrar este plasma hiperconcentrado directamente en el cuero cabelludo, los factores de crecimiento activan de forma natural las células madre del folículo piloso, estimulan la formación de nuevos vasos sanguíneos y aumentan la vascularización local. Como resultado, se reactivan los folículos en fase de reposo y se repara el tejido capilar desde el interior.',
+      descripcion: 'Es un tratamiento médico-estético de bioestimulación celular y terapia biológica autóloga, diseñado para frenar la pérdida de cabello, potenciar el nacimiento de pelo nuevo y engrosar los folículos debilitados. Consiste en la aplicación intradérmica de una alta concentración de plaquetas obtenidas de la propia sangre del paciente, las cuales contienen factores de crecimiento.\n\nEl procedimiento se realiza de forma inmediata en la consulta: se extrae una pequeña muestra de sangre al paciente y se somete a un proceso de centrifugado médico. Esto permite separar las plaquetas del resto de los componentes sanguíneos. Al infiltrar este plasma hiperconcentrado directamente en el cuero cabelludo, los factores de crecimiento activan de forma natural las células madre del folículo piloso, estimulan la formación de nuevos vasos sanguíneos y aumentan la vascularización local. Como resultado, se reactivan los folículos en fase de reposo y se repara el tejido capilar desde el interior.',
       ventajas: [],
       faqs: [
         {
@@ -1748,7 +1748,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
         },
         {
           pregunta: 'Cuidados post-tratamiento: ¿Qué hacer después de la sesión?',
-          respuesta: 'Al tratarse de una infiltración médica con micropunciones transitorias, es fundamental mantener unas pautas higiénicas sencillas durante las horas posteriores:\n\n• No laves tu cabello ni mojes el cuero cabelludo durante las 12-24 horas posteriores a la sesión, permitiendo que la zona se asiente y las micropunciones se sellen por completo de forma natural.\n• No frotes, rasques ni masajes el cuero cabelludo con fuerza. Cuando laves la cabeza por primera vez, hazlo de forma suave con un champú neutro y agua tibia.\n• Evita realizar ejercicio físico intenso, acudir a saunas, spas, baños turcos o pfscinas con cloro durante las primeras 48 horas para prevenir irritaciones o infecciones asociadas a la sudoración.\n• No utilices gorras, sombreros ajustados ni cascos de moto inmediatamente después del tratamiento para evitar la fricción y la acumulación de calor local.\n• Pospone la aplicación de tintes, keratinas o decoloraciones durante los 7 días posteriores a la sesión.'
+          respuesta: 'Al tratarse de una infiltración médica con micropunciones transitorias, es fundamental mantener unas pautas higiénicas sencillas durante las horas posteriores:\n\n• No laves tu cabello ni mojes el cuero cabelludo durante las 12-24 horas posteriores a la sesión, permitiendo que la zona se asiente y las micropunciones se sellen por completo de forma natural.\n• No frotes, rasques ni masajes el cuero cabelludo con fuerza. Cuando laves la cabeza por primera vez, hazlo de forma suave con un champú neutro y agua tibia.\n• Evita realizar ejercicio físico intenso, acudir a saunas, spas, baños turcos o piscinas con cloro durante las primeras 48 horas para prevenir irritaciones o infecciones asociadas a la sudoración.\n• No utilices gorras, sombreros ajustados ni cascos de moto inmediatamente después del tratamiento para evitar la fricción y la acumulación de calor local.\n• Pospone la aplicación de tintes, keratinas o decoloraciones durante los 7 días posteriores a la sesión.'
         },
         {
           pregunta: '¿De qué depende la duración de los resultados?',
@@ -2404,7 +2404,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
   'resurfacing-frax': {
     nombre: 'Resurfacing Facial No Ablativo (Láser Frax)',
     tituloDescripcion: '¿Qué es el Resurfacing Facial No Ablativo y qué tecnología se utiliza?',
-    imagen: imgProvisional,
+    imagen: '/tratamientos/laser-resurfacing-facial.jpeg',
     descripcionBreve: 'Reseteo celular profundo para alisar arrugas y textura sin necesidad de bajas médicas prolongadas.',
     antesDespues: AD,
     parametros: [
@@ -2614,7 +2614,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
       { titulo: 'Sesiones', valor: '1 a 2 sesiones al año' }
     ],
     detalles: {
-      descripcion: 'El Tensado Cutáneo mediante HIFU (High-Intensity Focused Ultrasound) es un tratamiento médico no invasivo diseñado para combatir la flacidez, reafirmar los tejidos y redefinir el óvalo facial sin necesidad de cirugía ni tiempo de baja. Esta plataforma emite ondas de ultrasonido de alta intensidad que alcanzan el plano SMAS (Sistema Músculo-Aponuerótico Superficial) provocando un tensado profundo y duradero.\n\nEn nuestra clínica utilizamos Ultraformer, la plataforma médica de ultrasonidos focalizados de última generación. Su tecnología trabaja mediante micropuntos de coagulación térmica precisos a diferentes profundidades fijas (1.5 mm, 3.0 mm y 4.5 mm), generando una respuesta biológica inmediata y una remodelación tisular progresiva:\n\n- Plano SMAS (4.5 mm): Genera la contracción y el anclaje del tejido muscular y facial, redefiniendo la línea mandibular, la papada y el cuello.\n- Dermis Profunda y Superficial (3.0 mm y 1.5 mm): Estimula la síntesis de colágeno y elastina, densificando la piel, mejorando la elasticidad y suavizando arrugas finas en rostro, periocular y escote.\n\nLa precisión de Ultraformer permite concentrar la energía térmica en la profundidad exacta deseada sin lesionar la epidermis ni los tejidos adyacentes, lo que garantiza máxima seguridad, confort y una reincorporación inmediata a tu rutina.',
+      descripcion: 'El Tensado Cutáneo mediante HIFU (High-Intensity Focused Ultrasound) es un tratamiento médico no invasivo diseñado para combatir la flacidez, reafirmar los tejidos y redefinir el óvalo facial sin necesidad de cirugía ni tiempo de baja. Esta plataforma emite ondas de ultrasonido de alta intensidad que alcanzan el plano SMAS (Sistema Músculo-Aponeurótico Superficial) provocando un tensado profundo y duradero.\n\nEn nuestra clínica utilizamos Ultraformer, la plataforma médica de ultrasonidos focalizados de última generación. Su tecnología trabaja mediante micropuntos de coagulación térmica precisos a diferentes profundidades fijas (1.5 mm, 3.0 mm y 4.5 mm), generando una respuesta biológica inmediata y una remodelación tisular progresiva:\n\n- Plano SMAS (4.5 mm): Genera la contracción y el anclaje del tejido muscular y facial, redefiniendo la línea mandibular, la papada y el cuello.\n- Dermis Profunda y Superficial (3.0 mm y 1.5 mm): Estimula la síntesis de colágeno y elastina, densificando la piel, mejorando la elasticidad y suavizando arrugas finas en rostro, periocular y escote.\n\nLa precisión de Ultraformer permite concentrar la energía térmica en la profundidad exacta deseada sin lesionar la epidermis ni los tejidos adyacentes, lo que garantiza máxima seguridad, confort y una reincorporación inmediata a tu rutina.',
       ventajas: [],
       faqs: [
         {
@@ -2797,7 +2797,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
   'bruxismo': {
   nombre: 'Tratamiento médico del Bruxismo',
   imagen: '/tratamientos/bruxismo.jpeg', 
-  tituloDescripcion: '¿Cómo es el Tratamiento del Bruxismo...',
+  tituloDescripcion: '¿Cómo es el tratamiento médico del bruxismo?',
   // ... resto del código
     descripcionBreve: 'Aliviamos dolores mandibulares, evitamos fracturas dentales y afinamos tu rostro inferior relajando la musculatura de masticación.',
     antesDespues: AD,
@@ -2889,12 +2889,15 @@ export const indiceBusquedaGlobal = [
   { nombre: 'Limpieza Facial Renovadora', slug: 'limpieza-facial-renovadora', categoria: 'Faciales', palabrasClave: 'limpieza, hidratacion, renovadora, peeling enzimatico, piel seca' },
   { nombre: 'Higiene Facial Profunda Detox', slug: 'higiene-facial-profunda-detox', categoria: 'Faciales', palabrasClave: 'limpieza profunda, detox, extraccion, puntos negros, poros, granos, comedones' },
   { nombre: 'Protocolo Venencia Glow & Regeneración', slug: 'protocolo-venencia-glow', categoria: 'Faciales', palabrasClave: 'venencia glow, dermapen, vitaminas, rejuvenecimiento, microneedling, ojeras' },
+  { nombre: 'Glacē: Hidrodermoabrasión Médica', slug: 'glace-hidrodermoabrasion', categoria: 'Faciales', palabrasClave: 'glace, hidrodermoabrasion, limpieza, glass skin' },
+  { nombre: 'Protocolo PROXN', slug: 'protocolo-proxn', categoria: 'Faciales', palabrasClave: 'proxn, antioxidante, antioxidantes' },
   { nombre: 'Mesoterapia Lipolítica', slug: 'mesoterapia-lipolitica', categoria: 'Corporales', palabrasClave: 'grasa, celulitis' },
   { nombre: 'Esclerosis Vascular', slug: 'esclerosis-vascular', categoria: 'Corporales', palabrasClave: 'varices, arañas' },
   { nombre: 'Inductores de Colágeno Corporal', slug: 'inductores-corporales', categoria: 'Corporales', palabrasClave: 'flacidez corporal' },
   { nombre: 'Aumento de glúteos', slug: 'aumento-gluteos', categoria: 'Corporales', palabrasClave: 'gluteos, culo' },
   { nombre: 'Mesoterapia capilar', slug: 'mesoterapia-capilar', categoria: 'Capilares', palabrasClave: 'pelo, vitaminas pelo' },
   { nombre: 'Maderoterapia Corporal', slug: 'maderoterapia', categoria: 'Corporales', palabrasClave: 'maderoterapia, celulitis, masaje, madera, drenaje' },
+  { nombre: 'Depilación Láser Médica', slug: 'depilacion-laser', categoria: 'Corporales', palabrasClave: 'depilacion, laser, vello, pelo' },
   { nombre: 'Control de Peso Médico (GLP-1)', slug: 'control-peso-medico', categoria: 'Corporales', palabrasClave: 'peso, adelgazar, obesidad, glp1, glp-1, saxenda, wegovy, ozempic, grasa, adelgazamiento' },
   { nombre: 'Láser LED capilar', slug: 'laser-led-capilar', categoria: 'Capilares', palabrasClave: 'led, fotobiologica' },
   { nombre: 'PRP Capilar', slug: 'prp-capilar', categoria: 'Capilares', palabrasClave: 'plasma pelo' },
@@ -3019,7 +3022,7 @@ export const estructuraMenuTratamientos: MenuItem[] = [
     nombre: '5. Plataformas Médicas y Láser',
     items: [
       { nombre: 'Acné Activo e Inflamatorio (VL 555).', slug: 'acne-activo-vl555' },
-      { nombre: 'Fotorejuvenecimiento (PR 530 / CL 555).', slug: 'fotorejuvenecimiento-nordlys' },
+      { nombre: 'Fotorejuvenecimiento (PR 530 / VL 555).', slug: 'fotorejuvenecimiento-nordlys' },
       { nombre: 'Rosácea, Cuperosis y Rojeces (VL 555).', slug: 'rosacea-nordlys' },
       { nombre: 'Rejuvenecimiento Global - Protocolo Light & Bright.', slug: 'light-bright-nordlys' },
       { nombre: 'Resurfacing Facial No Ablativo (Láser Frax).', slug: 'resurfacing-frax' },
