@@ -1441,7 +1441,50 @@ export const tratamientosData: Record<string, Tratamiento> = {
       ]
     }
   }, // <-- Y aquí termina el tratamiento de aumento de glúteos
-  'maderoterapia': {
+    'tratamiento-estrias': {
+    nombre: "Tratamiento de Estrías",
+    imagen: imgProvisional,
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "IPL Nordlys™ VL 555 / PR 530, Frax 1550 y Láser CO2 Fraccionado" },
+      { titulo: "Sesiones", valor: "entre 3 y 6 sesiones" },
+      { titulo: "Frecuencia", valor: "cada 4 a 8 semanas" },
+      { titulo: "Recuperación", valor: "24 a 48 horas (IPL o Frax 1550); entre el 4.º y el 7.º día (CO2)" },
+    ],
+    detalles: {
+      descripcion: "Las estrías se producen cuando las fibras de colágeno y elastina de la dermis se rompen por un estiramiento rápido de la piel (embarazo, cambios de peso, crecimiento o desarrollo muscular), dando lugar a una cicatriz atrófica lineal.\n\nEl éxito en el abordaje de las estrías depende directamente de su fase de evolución, coloración, profundidad y del fototipo de piel. Por ello, en Clínica Venencia no aplicamos un protocolo único, sino que seleccionamos y combinamos distintas tecnologías médicas tras una valoración individualizada:\n\n• Luz Pulsada de Banda Estrecha (IPL Nordlys™ VL 555 / PR 530): Indicada en estrías recientes de color rojizo o violáceo, donde existe un componente vascular e inflamatorio activo que permite frenar su progresión y mejorar el tono de forma temprana.\n• Láser No Ablativo (Frax 1550): Estimula la síntesis de colágeno en profundidad respetando intacta la superficie de la piel. Ideal para estrías en fase de transición, pieles con fototipos más altos o pacientes que buscan una recuperación inmediata.\n• Láser CO2 Fraccionado (Ablativo): El estándar de oro para estrías antiguas o nacaradas, más profundas y fibrosas, ya que renueva tanto la capa superficial como las capas profundas de la dermis para estrechar la estría y alisar la textura cutánea.\n\nPrincipales indicaciones:\n• Estrías recientes de tono rojizo o violáceo.\n• Estrías antiguas de color blanco o nacarado.\n• Estrías post embarazo en abdomen, flancos y pecho.\n• Estrías por cambios de peso o crecimiento en glúteos, muslos, caderas y brazos.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Por qué es importante el tiempo de evolución de la estría?",
+          respuesta: "Porque una estría cambia biológicamente con el tiempo. Cuando es reciente (roja o violácea) conserva riego sanguíneo y responde mucho más rápido a tratamientos vasculares (IPL) y de bioestimulación suave (Frax 1550). Cuando ya es antigua (blanca o nacarada) se ha convertido en un tejido cicatricial fibroso sin vascularización, por lo que requiere una remodelación más profunda con láser fraccionado (Frax 1550 o CO2)."
+        },
+        {
+          pregunta: "¿Se pueden eliminar por completo las estrías blancas o antiguas?",
+          respuesta: "Aunque ningún tratamiento médico borra al 100 % una estría ya instaurada, la combinación de láser fraccionado logra una mejora muy visible: estrecha el ancho de la estría, eleva su fondo hundido y unifica el tono y el relieve con la piel sana de alrededor para que resulte mucho menos perceptible."
+        },
+        {
+          pregunta: "¿Es un tratamiento doloroso?",
+          respuesta: "No. En las sesiones con IPL o Frax 1550 la molestia es mínima gracias a la refrigeración y parámetros controlados, y cuando empleamos Láser CO2 o Frax de alta intensidad aplicamos crema anestésica tópica durante 30 a 45 minutos previos para que el procedimiento sea perfectamente tolerable."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "Habitualmente se recomiendan entre 3 y 6 sesiones, espaciadas cada 4 a 8 semanas según la tecnología utilizada. En muchos pacientes alternamos distintas plataformas (por ejemplo, IPL seguido de Frax 1550 o CO2) para abordar tanto el color como la textura en el menor número de sesiones posible."
+        },
+        {
+          pregunta: "¿Cómo es la recuperación después de cada sesión?",
+          respuesta: "Depende del equipo empleado: con IPL o Frax 1550 solo notarás un enrojecimiento leve durante 24 a 48 horas, pudiendo hacer vida normal de inmediato. Con Láser CO2 Fraccionado, además del enrojecimiento inicial, aparecerán unas microcostras muy finas que se desprenden de forma natural entre el 4.º y el 7.º día."
+        },
+        {
+          pregunta: "¿En qué época del año se puede realizar?",
+          respuesta: "Los protocolos con IPL y Frax 1550 pueden realizarse durante gran parte del año siempre que la zona no esté recién bronceada ni vaya a exponerse al sol directo. Las sesiones que incluyan Láser CO2 Fraccionado se realizan exclusivamente en otoño e invierno (de octubre a marzo/abril)."
+        },
+      ],
+      evidencia: []
+    }
+  },
+'maderoterapia': {
     nombre: 'Maderoterapia Corporal',
     tituloDescripcion: '¿Qué es el tratamiento de Maderoterapia Corporal?',
     imagen: '/tratamientos/maderoterapia.jpeg', // Se enlazará a tu foto cuando la subas a assets
@@ -2451,57 +2494,181 @@ export const tratamientosData: Record<string, Tratamiento> = {
       ]
     }
   },
-  'cicatrices-estrias-frax': {
-    nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550)',
-    tituloDescripcion: '¿Qué es el tratamiento de Cicatrices y Estrías con el sistema Frax 1550 de Candela?',
-    imagen: '/tratamientos/laser-cicatrices-acne.jpeg',
-    descripcionBreve: 'Micro-estimulación térmica para romper el tejido fibrótico dañado y obligar a tu cuerpo a generar piel nueva y lisa.',
-    antesDespues: AD,
-    parametros: [
-      { titulo: 'Tecnología', valor: 'Frax 1550' },
-      { titulo: 'Tiempo', valor: '45 min' },
-      { titulo: 'Resultados', valor: 'Progresivos y estructurales' },
-      { titulo: 'Sesiones', valor: '3 a 5 sesiones' }
-    ],
-    detalles: {
-      descripcion: 'Es un procedimiento médico avanzado de remodelación dérmica profunda que utiliza el láser fraccionado no ablativo Frax 1550. Está diseñado específicamente para corregir imperfecciones estructurales de la piel como las cicatrices de acné, cicatrices quirúrgicas o traumáticas, y estrías corporales (tanto las rojas de reciente aparición como las blancas ya consolidadas).\n\nEl cabezal Frax 1550 emite miles de haces de luz microscópicos que penetran de forma profunda en la dermis sin romper ni evaporar la capa más superficial de la piel (la epidermis). Estas microcolumnas de calor térmico controlado actúan rompiendo de forma selectiva los tejidos fibróticos rígidos y desgarrados que hunden la piel, forzando a las células de la dermis a iniciar una respuesta de curación natural que fabrica colágeno estructural y elastina nuevos. El resultado es una piel visiblemente más lisa, uniforme y con una reducción drástica de la profundidad de las marcas.',
-      ventajas: [],
-      faqs: [
-        {
-          pregunta: '¿Cuántas sesiones se necesitan y cuándo se aprecian los resultados?',
-          respuesta: 'La reparación del tejido conectivo dañado es un proceso biológico que requiere tiempo. El protocolo clínico estándar pauta entre 3 y 5 sesiones, realizadas con un intervalo estricto de 4 semanas entre cada una de ellas.\n\nLos resultados se aprecian en dos fases diferenciadas:\n• Resultados Iniciales: A partir de los 7 a 10 días posteriores a la primera sesión, una vez que finaliza la sutil renovación superficial, el paciente nota una mejoría evidente en la suavidad, la textura y el tono global de la piel.\n• Resultados Definitivos (Remodelación): La verdadera corrección —el aplanamiento de las estrías y la elevación del fondo de las cicatrices de acné— se consolida de forma espectacular entre el segundo y el cuarto mes tras finalizar el protocolo. Este es el tiempo biológico que necesitan los fibroblastos para madurar las nuevas redes de colágeno.'
-        },
-        {
-          pregunta: '¿Es doloroso el tratamiento con el láser Frax 1550?',
-          respuesta: 'Al trabajar a niveles profundos de la dermis, el disparo del láser genera un estímulo térmico perceptible. Para garantizar el confort absoluto del paciente, antes de iniciar la sesión aplicamos una crema anestésica de alta potencia médica en la zona a tratar. Además, la pieza de mano del sistema Nordlys de Candela incorpora un canal de enfriamiento continuo por aire que protege la piel en todo momento e insensibiliza la zona.'
-        },
-        {
-          pregunta: '¿Qué debo tener en cuenta antes de acudir a mi sesión?',
-          respuesta: 'Para optimizar la eficacia del láser Frax 1550 y evitar cualquier complicación pigmentaria, es fundamental seguir estas indicaciones:\n\n• Exposición solar prohibida: No debes tomar el sol ni presentar un bronceado activo (incluyendo solárium o autobronceadores) en las 4 semanas previas al tratamiento. La piel debe estar en su tono basal.\n• Suspende activos renovadores: Interrumpe la aplicación de cremas con retinol, ácido glicólico, salicílico o fórmulas despigmentantes entre 3 y 5 días antes de la cita.\n• La zona a tratar debe estar libre de infecciones, heridas abiertas o brotes de acné purulento severo el día de la sesión.'
-        },
-        {
-          pregunta: 'Cuidados post-tratamiento: ¿Cómo es la recuperación en casa?',
-          respuesta: 'La gran ventaja del láser no ablativo Frax 1550 es su mínimo tiempo de recuperación (downtime). Al salir de la consulta, la zona tratada presentará un eritema (rojez) moderado, una ligera inflamación y sensación de calor que remite en 24-48 horas. Las pautas post-sesión innegociables son:\n\n• Fotoprotección solar absoluta (Obligatoria): Aplica protector solar de amplio espectro (SPF 50+) cada 2-3 horas todos los días del año si la zona está expuesta (como el rostro en cicatrices de acné). El sol sobre la piel en fase de curación generaría manchas oscuras permanentes.\n• Entre el tercer y el quinto día, notarás que la piel adquiere una textura áspera muy fina. Está estrictamente prohibido rascar, frotar o usar exfoliantes; las microcostras invisibles deben caer solas en 5-7 días.\n• Aplica de forma generosa (3-4 veces al día) la crema reparadora o bálsamo cicatrizante específico prescrito en consulta para acelerar la recuperación de la barrera cutánea.\n• Pospone el uso de saunas, baños turcos, spas o entrenamientos de alta intensidad que provoquen sudoración excesiva durante las primeras 48 horas.'
-        },
-        {
-          pregunta: '¿Los resultados sobre las cicatrices y estrías son definitivos?',
-          respuesta: 'Sí, los resultados logrados con el láser Frax 1550 son permanentes. El colágeno y la elastina nuevos que fabrica tu propio organismo para rellenar las cicatrices atróficas de acné o para unir el tejido roto de las estrías forman una nueva estructura dérmica que no se reabsorbe ni desaparece con el tiempo. La textura ganada y la atenuación de las marcas se mantienen estables a largo plazo, logrando una mejora definitiva en la calidad de la piel del paciente.'
-        },
-        {
-          pregunta: '¿Cuáles son las contraindicaciones de este tratamiento?',
-          respuesta: '• Embarazo y periodo de lactancia.\n• Pieles recientemente bronceadas o con previsión de exposición solar intensa inmediata.\n• Consumo reciente de Isotretinoína oral: Se debe evaluar en consulta el tiempo de seguridad transcurrido tras la última toma antes de someter la piel al láser profundo, conforme a las guías clínicas actuales.\n• Infecciones activas en la zona: Presencia de brotes de herpes labial activo o infecciones bacterianas abiertas el día de la cita.\n• Historial de cicatrización anómala (tendencia demostrada a la formación de queloides severos).'
-        }
-      ],
-      evidencia: [
-        { 
-          titulo: "Manejo de Cicatrices Atróficas de Acné con Láser Fraccionado 1550 nm", 
-          fuente: "Journal of Cosmetic Dermatology (PubMed)", 
-          link: "https://pubmed.ncbi.nlm.nih.gov/20302568/" 
-        }
-      ]
-    }
-  },
-  'hemangiomas-nordlys': {
+    'resurfacing-ablativo-co2': {
+    nombre: "Resurfacing Ablativo y Arrugas Profundas (Láser CO2 Fraccionado)",
+    imagen: "/clinica/CO2.jpg",
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "Láser CO2 fraccionado (10.600 nm)" },
+      { titulo: "Sesiones", valor: "1 a 3 sesiones" },
+      { titulo: "Recuperación social", valor: "5 a 7 días" },
+      { titulo: "Preparación", valor: "Anestesia tópica de 30 a 45 minutos" },
+    ],
+    detalles: {
+      descripcion: "El resurfacing ablativo con láser CO2 fraccionado (10.600 nm) es considerado el estándar de oro en dermatología y medicina estética para la regeneración intensiva de la piel. A diferencia de otros láseres que trabajan solo desde el interior, el CO2 fraccionado renueva directamente la capa más externa y dañada de la piel, respetando microzonas de tejido sano que permiten una regeneración rápida y segura\n\nEste mecanismo doble permite eliminar las capas cutáneas dañadas por el sol y el paso del tiempo, mientras genera un estímulo térmico profundo que activa de forma intensa a los fibroblastos para producir nuevo colágeno y elastina. El resultado es una piel visiblemente más lisa, firme, uniforme y rejuvenecida desde sus capas estructurales.\n\nPrincipales indicaciones:\n• Arrugas estáticas profundas y líneas de expresión marcadas (código de barras, contorno ocular, mejillas).\n• Fotoenvejecimiento severo y elastosis solar.\n• Textura cutánea irregular y poros muy dilatados.\n• Flacidez leve a moderada asociada al envejecimiento de la piel.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿En qué se diferencia el Láser CO2 Fraccionado de otros láseres de rejuvenecimiento?",
+          respuesta: "Mientras que los láseres no ablativos (como el Frax 1550) calientan la dermis sin alterar la superficie de la piel, el láser CO2 es ablativo: renueva físicamente la capa externa de la piel al mismo tiempo que remodela la dermis profunda. Esto permite obtener resultados mucho más potentes en arrugas marcadas y textura en menos sesiones, a cambio de un tiempo de recuperación mayor."
+        },
+        {
+          pregunta: "¿Es un procedimiento doloroso?",
+          respuesta: "No, ya que realizamos una preparación previa aplicando anestesia tópica de alta eficacia durante 30 a 45 minutos antes de iniciar la sesión. Durante el tratamiento notarás una sensación de calor intenso perfectamente tolerable."
+        },
+        {
+          pregunta: "¿Cómo es la recuperación y cuántos días de baja social requiere?",
+          respuesta: "Al ser un tratamiento ablativo, la piel atraviesa un proceso natural de renovación controlada. Durante las primeras 24-48 horas notarás enrojecimiento e inflamación moderada, seguidos de la aparición de unas microcostras muy finas que se irán desprendiendo de forma natural entre el 4º y el 7º día. Recomendamos planificar entre 5 y 7 días de recuperación social tranquila antes de eventos importantes."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "Gracias a la potencia de la tecnología fraccionada ablativa, muchos pacientes logran una mejora muy significativa con 1 sola sesión. En casos de fotoenvejecimiento muy marcado o arrugas profundas, pueden pautarse entre 1 y 3 sesiones espaciadas un mínimo de 6 a 8 semanas, siempre tras valoración médica individualizada."
+        },
+        {
+          pregunta: "¿Cuándo se ven los resultados definitivos?",
+          respuesta: "Notarás una mejora inicial en la luminosidad y suavidad de la piel en cuanto caen las microcostras (a partir de la primera semana). Sin embargo, la remodelación del colágeno profundo continúa de forma progresiva durante los 3 a 6 meses posteriores al tratamiento, momento en el que se aprecia el resultado final de firmeza y atenuación de arrugas."
+        },
+        {
+          pregunta: "¿En qué época del año se puede realizar?",
+          respuesta: "Debido a la sensibilidad de la piel recién renovada frente a la radiación ultravioleta, este tratamiento se realiza exclusivamente en los meses de otoño e invierno (de octubre a marzo/abril), siendo imprescindible el uso estricto de fotoprotección solar SPF 50+ durante todo el proceso de recuperación."
+        },
+      ],
+      evidencia: []
+    }
+  },
+  'cicatrices-estrias-frax': {
+    nombre: "Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550 / CO2)",
+    imagen: "/tratamientos/laser-cicatrices-acne.jpeg",
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "Láser Frax 1550 y Láser CO2 Fraccionado" },
+      { titulo: "Sesiones", valor: "entre 3 y 5 sesiones" },
+      { titulo: "Recuperación", valor: "24 a 48 horas (Frax 1550); entre el 4.º y el 7.º día (CO2)" },
+      { titulo: "Preparación", valor: "anestesia tópica durante 30 a 45 minutos" },
+    ],
+    detalles: {
+      descripcion: "No todas las cicatrices ni todas las estrías responden igual a un único tratamiento. Por ello, en Clínica Venencia abordamos este tipo de lesiones combinando dos de las plataformas láser más eficaces de la medicina estética: el Láser Frax 1550 (no ablativo) y el Láser CO2 Fraccionado (ablativo).\n\nAmbos sistemas generan microzonas de estímulo térmico controlado en profundidad para romper el tejido fibroso de la cicatriz o estría y activar la formación de nuevo colágeno y elastina. Tras una valoración médica individualizada, seleccionamos una plataforma u otra —o las alternamos en un protocolo combinado— según la profundidad de la lesión, el fototipo de piel y el tiempo de recuperación disponible de cada paciente.\n\nPrincipales indicaciones:\n• Cicatrices de acné (marcas hundidas, atróficas o textura irregular).\n• Cicatrices quirúrgicas o traumáticas.\n• Estrías recientes (rojizas) y estrías antiguas (nacaradas o blancas) en abdomen, glúteos, muslos, pecho o brazos.\n• Poros muy dilatados y marcas residuales.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Cuándo se utiliza el Láser Frax 1550 y cuándo el Láser CO2?",
+          respuesta: "El Frax 1550 trabaja en profundidad respetando intacta la superficie de la piel, por que es ideal para marcas superficiales o moderadas, estrías recientes, pieles más oscuras o pacientes que necesitan reincorporarse a su vida diaria de inmediato. El Láser CO2 Fraccionado, al renovar también la capa externa de la piel, ofrece una potencia superior para cicatrices de acné profundas, marcas muy fibrosas o estrías antiguas que requieren una regeneración más intensiva."
+        },
+        {
+          pregunta: "¿Las cicatrices o estrías desaparecen por completo?",
+          respuesta: "En medicina estética hablamos siempre de remodelación y atenuación significativa, no de borrado total. El objetivo es suavizar los bordes de la cicatriz, elevar el fondo de las marcas hundidas y unificar el tono y la textura con la piel sana de alrededor para que resulten mucho menos visibles."
+        },
+        {
+          pregunta: "¿Es un tratamiento doloroso?",
+          respuesta: "No. Antes de iniciar la sesión aplicamos anestesia tópica durante 30 a 45 minutos para garantizar tu comodidad. Durante el procedimiento notarás una sensación de calor puntual perfectamente tolerable."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "Depende del tipo de lesión y del láser empleado. Por lo general, se recomiendan entre 3 y 5 sesiones espaciadas cada 4 a 8 semanas. En muchos casos alternamos sesiones de Frax 1550 y CO2 para potenciar el resultado reduciendo los tiempos de recuperación."
+        },
+        {
+          pregunta: "¿Cómo es la recuperación después de cada sesión?",
+          respuesta: "Con Frax 1550 solo notarás enrojecimiento e inflamación leve durante 24 a 48 horas, pudiendo maquillarte y hacer vida normal al día siguiente. Con Láser CO2, además del enrojecimiento inicial, aparecerán unas microcostras finas que se desprenden de forma natural entre el 4.º y el 7.º día."
+        },
+        {
+          pregunta: "¿Se puede realizar en cualquier época del año?",
+          respuesta: "El protocolo con Frax 1550 puede realizarse prácticamente todo el año evitando la exposición solar directa intensa. En cambio, las sesiones que incluyan Láser CO2 se realizan exclusivamente en otoño e invierno (de octubre a marzo/abril) y requieren fotoprotección estricta SPF 50+ durante todo el proceso."
+        },
+      ],
+      evidencia: [
+        { titulo: "Manejo de Cicatrices Atróficas de Acné con Láser Fraccionado 1550 nm", fuente: "Journal of Cosmetic Dermatology (PubMed)", link: "https://pubmed.ncbi.nlm.nih.gov/20302568/" }
+      ]
+    }
+  },
+  'eliminacion-lesiones-benignas-co2': {
+    nombre: "Eliminación de Lesiones Benignas y Cirugía Menor (Láser CO2 Quirúrgico)",
+    imagen: "/clinica/CO2.jpg",
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "Láser CO2 quirúrgico" },
+      { titulo: "Sesiones", valor: "1 sola sesión" },
+      { titulo: "Cicatrización", valor: "entre 5 y 10 días" },
+      { titulo: "Anestesia", valor: "crema anestésica tópica o anestesia local" },
+    ],
+    detalles: {
+      descripcion: "El modo quirúrgico del Láser CO2 actúa como un bisturí de alta precisión que permite eliminar lesiones cutáneas benignas capa por capa, respetando al máximo el tejido sano de alrededor.\n\nA diferencia de la cirugía convencional con bisturí, el láser CO2 coagula simultáneamente los pequeños vasos sanguíneos mientras actúa. Esto evita el sangrado durante el procedimiento, reduce drásticamente el riesgo de infección o inflamación, elimina la necesidad de puntos de sutura y favorece una cicatrización mucho más rápida y estética.\n\nPrincipales indicaciones:\n• Fibromas blandos o acrocordones (especialmente en cuello, axilas, escote y párpados).\n• Queratosis seborreicas.\n• Verrugas vulgares o planas.\n• Xantelasmas (acumulaciones benignas de colesterol en los párpados).\n• Hiperplasias sebáceas y puntos rubí elevados.\n• Nevos (lunares) intradérmicos benignos sobreelevados, siempre tras valoración médica previa.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Es necesaria una valoración médica previa antes de eliminar un lunar o lesión?",
+          respuesta: "Sí, es imprescindible. Antes de realizar cualquier procedimiento, realizamos una valoración clínica y dermatoscopia para confirmar que la lesión es completamente benigna y apta para su eliminación mediante láser. Ante cualquier lesión con criterios sospechosos o que requiera estudio histológico, se derivará para extirpación quirúrgica convencional y biopsia."
+        },
+        {
+          pregunta: "¿Duele el procedimiento?",
+          respuesta: "No. Para lesiones muy superficiales o pequeñas suele ser suficiente con crema anestésica tópica. En lesiones más profundas o de mayor tamaño aplicamos una pequeña infiltración de anestesia local en la zona, por lo que el paciente no siente absolutamente ninguna molestia durante el tratamiento."
+        },
+        {
+          pregunta: "¿Queda cicatriz después de eliminar la lesión?",
+          respuesta: "El láser CO2 ofrece el mejor resultado estético posible en cirugía menor, ya que permite controlar la profundidad al milímetro y no requiere puntos. Tras la caída de la pequeña costra, queda una piel rosada que va igualando su tono con el resto de la piel de forma progresiva hasta resultar prácticamente imperceptible."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "En la gran mayoría de los casos, la lesión se elimina por completo en 1 sola sesión. Únicamente en lesiones muy extensas o profundas puede recomendarse realizar el tratamiento en dos tiempos para garantizar la mejor cicatrización estética."
+        },
+        {
+          pregunta: "¿Qué cuidados requiere la zona después del tratamiento?",
+          respuesta: "Es un procedimiento ambulatorio que permite hacer vida normal de inmediato. Se formará una pequeña costra superficial que caerá por sí sola entre los 5 y 10 días posteriores (sin arrancarla). Durante ese tiempo solo deberás mantener la zona limpia, aplicar la pomada reparadora o antibiótica pautada en consulta y protegerla estrictamente del sol con SPF 50+ una vez caída la costra para evitar marcas de pigmentación."
+        },
+        {
+          pregunta: "¿Se puede realizar en cualquier época del año?",
+          respuesta: "Aunque el procedimiento puede hacerse en cualquier momento, los meses de otoño, invierno y primavera son los más recomendables para minimizar la exposición solar sobre la piel recién cicatrizada, especialmente en zonas muy expuestas como el rostro, el cuello o el escote."
+        },
+      ],
+      evidencia: []
+    }
+  },
+  'rejuvenecimiento-periocular-co2': {
+    nombre: "Rejuvenecimiento Periocular y Blefaroplastia sin Cirugía (Láser CO2)",
+    imagen: "/clinica/CO2.jpg",
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "Láser CO2 Fraccionado" },
+      { titulo: "Sesiones", valor: "entre 1 y 3 sesiones" },
+      { titulo: "Recuperación", valor: "edema durante los primeros 2 a 4 días; microcostras entre el 4.º y el 7.º día" },
+      { titulo: "Anestesia", valor: "30 a 45 minutos" },
+    ],
+    detalles: {
+      descripcion: "La piel del contorno ocular es hasta cinco veces más fina que la del resto del rostro, por que suele ser la primera zona en mostrar signos de cansancio, pérdida de firmeza y arrugas marcadas. El Láser CO2 Fraccionado permite abordar esta área tan delicada con una precisión milimétrica, ofreciendo una alternativa médica eficaz a la cirugía tradicional en casos leves a moderados.\n\nMediante microimpulsos de energía controlada, el láser renueva la capa superficial envejecida y genera una contracción térmica inmediata en la dermis, estimulando intensamente la síntesis de nuevo colágeno y elastina. El resultado es una retracción progresiva del exceso de piel del párpado superior e inferior, una mirada más abierta y descansada y una notable suavización de las arrugas perioculares.\n\nPrincipales indicaciones:\n• Flacidez leve a moderada y exceso de piel en el párpado superior (efecto párpado caído).\n• Arrugas finas y marcadas en el párpado inferior y \"patas de gallo\".\n• Pérdida de firmeza, piel fina o aspecto envejecido en todo el contorno ocular.\n• Pacientes que buscan rejuvenecer la mirada sin incisiones, cicatrices ni anestesia general.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Sustituye este tratamiento a una blefaroplastia quirúrgica?",
+          respuesta: "Es la alternativa ideal para pacientes con flacidez leve o moderada que desean tensar la piel del párpado y mejorar la calidad cutánea sin someterse a cirugía. En casos de exceso de piel muy severo o bolsas grasas muy prominentes, la cirugía convencional sigue siendo la indicación principal, algo que valoraremos con total honestidad en tu consulta médica previa."
+        },
+        {
+          pregunta: "¿Es seguro trabajar con láser tan cerca del ojo?",
+          respuesta: "Absolutamente. La seguridad ocular es nuestra máxima prioridad: antes de iniciar el procedimiento colocamos unos protectores oculares intraoculares médicos (lentes metálicas específicas para láser) tras aplicar gotas anestésicas en el ojo, garantizando una protección del 100% durante toda la sesión."
+        },
+        {
+          pregunta: "¿Es un procedimiento doloroso?",
+          respuesta: "No. Aplicamos anestesia tópica de alta potencia en la zona periocular durante 30 a 45 minutos antes del tratamiento, además de gotas anestésicas para la colocación del protector ocular. Durante la sesión solo notarás una leve sensación de calor perfectamente tolerable."
+        },
+        {
+          pregunta: "¿Cómo es la recuperación en la zona de los párpados?",
+          respuesta: "Al tratarse de una piel muy fina y vascularizada, es completamente normal presentar inflamación (edema) en los párpados durante los primeros 2 a 4 días, especialmente por las mañanas al despertar. También aparecerán unas microcostras muy finas que se desprenden de forma natural entre el 4.º y el 7.º día, dejando paso a una piel nueva, rosada y más tersa."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias y cuándo se ven los resultados?",
+          respuesta: "Habitualmente se recomiendan entre 1 y 3 sesiones, espaciadas un mínimo de 6 a 8 semanas según el grado de flacidez inicial. Notarás una primera mejora en la textura y luminosidad a partir de la primera semana, mientras que el efecto tensor y la retracción de la piel alcanzan su punto máximo entre los 3 y 6 meses posteriores, a medida que se forma el nuevo colágeno."
+        },
+        {
+          pregunta: "¿En qué época del año se recomienda realizarlo?",
+          respuesta: "Debido a la sensibilidad de la piel recién renovada frente al sol, este tratamiento se realiza exclusivamente en los meses de otoño e invierno (de octubre a marzo/abril). Durante la recuperación es imprescindible el uso de gafas de sol homologadas y fotoprotección solar SPF 50+ específica para el contorno de ojos."
+        },
+      ],
+      evidencia: []
+    }
+  },
+'hemangiomas-nordlys': {
     nombre: 'Hemangiomas y Puntos Rubí (VL 555)',
     tituloDescripcion: '¿Cómo es el tratamiento de Hemangiomas y Puntos Rubí con el aplicador VL 555?',
     imagen: '/tratamientos/hemangiomaspuntosrubi.jpeg',
@@ -2602,7 +2769,7 @@ export const tratamientosData: Record<string, Tratamiento> = {
     }
   },
 'tensado-cutaneo-hifu': {
-    nombre: 'Tensado Cutáneo y Flacidez (Ultraformer - HIFU)',
+    nombre: 'Tensado Cutáneo y Flacidez Profunda (Ultraformer - HIFU)',
     tituloDescripcion: '¿Qué es el Tensado Cutáneo con HIFU y qué tecnología se utiliza?',
     imagen: '/clinica/hifu.jpg',
     descripcionBreve: 'Tratamiento médico no invasivo diseñado para combatir la flacidez, reafirmar los tejidos y redefinir el óvalo facial sin cirugía.',
@@ -2648,7 +2815,163 @@ export const tratamientosData: Record<string, Tratamiento> = {
 
   // --- 6. TRATAMIENTOS AVANZADOS ---
   // --- 6. TRATAMIENTOS AVANZADOS ---
-  'rejuvenecimiento-manos': {
+    'indiba-rejuvenecimiento-facial': {
+    nombre: "Rejuvenecimiento y Firmeza Facial (INDIBA® Medical)",
+    imagen: imgProvisional,
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "448 kHz, capacitivo y resistivo" },
+      { titulo: "Sesiones", valor: "6 sesiones" },
+      { titulo: "Frecuencia", valor: "de 1 a 3 veces por semana" },
+      { titulo: "Mantenimiento", valor: "cada 4 a 6 semanas" },
+    ],
+    detalles: {
+      descripcion: "La radiofrecuencia médica INDIBA® utiliza una frecuencia específica y patentada (448 kHz) que actúa desde el interior de los tejidos para reactivar el metabolismo celular de forma natural y segura. A diferencia de otros sistemas térmicos más agresivos, INDIBA® combina dos modos de acción —capacitivo y resistivo— que permiten trabajar tanto en las capas más superficiales de la piel como en las estructuras profundas de sostén.\n\nEste estímulo incrementa la microcirculación, oxigena los tejidos y activa de manera progresiva la producción natural de colágeno y elastina. El resultado es un rostro más firme, descansado y luminoso desde la primera sesión, sin dolor, sin agujas y sin alterar la rutina diaria.\n\nPrincipales indicaciones:\n• Flacidez facial leve a moderada y pérdida de definición en el óvalo facial, cuello y escote.\n• Piel apagada, deshidratada o con signos de fatiga (ideal también como efecto flash antes de un evento).\n• Prevención del envejecimiento cutáneo y mantenimiento de la calidad de la piel.\n• Bolsas y ojeras de origen vascular o por retención de líquidos en el contorno ocular.\n• Potenciador y complemento ideal para prolongar los resultados de otros tratamientos médicos (inyectables, láseres o hilos).",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿En qué se diferencia INDIBA® de otras radiofrecuencias o del HIFU?",
+          respuesta: "Mientras que el HIFU (Ultraformer) genera micropuntos de calor intenso a gran profundidad para producir un tensado mecánico puntual, INDIBA® trabaja mediante bioestimulación celular continua y controlada a 448 kHz. Esto permite mejorar al mismo tiempo la firmeza, la hidratación, el drenaje y la calidad global de la piel de forma totalmente indolora, siendo compatible incluso con pieles sensibles o con rosácea."
+        },
+        {
+          pregunta: "¿Cómo se siente el tratamiento? ¿Es doloroso?",
+          respuesta: "Al contrario: es un procedimiento sumamente agradable y relajante. Durante la sesión notarás un calor suave, profundo y reconfortante en la piel, sin ningún tipo de molestia, rojez persistente ni sensación de quemazón."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "Aunque desde la primera sesión ya se aprecia un efecto inmediato de luminosidad, descongestión y buena cara, para lograr una reafirmación estructural duradera se recomienda un protocolo inicial de 6 sesiones (realizadas de 1 a 3 veces por semana), seguido de sesiones de mantenimiento cada 4 a 6 semanas según las necesidades de cada piel."
+        },
+        {
+          pregunta: "¿Requiere algún tiempo de recuperación?",
+          respuesta: "Ninguno. Al finalizar la sesión puedes maquillarte, hacer ejercicio y retomar tu actividad habitual de inmediato, lo que lo convierte en un tratamiento perfecto para realizar incluso a mediodía o justo antes de una ocasión especial."
+        },
+        {
+          pregunta: "¿Se puede realizar en verano o si llevo toxina botulínica o ácido hialurónico?",
+          respuesta: "Sí. Es una tecnología 100 % segura durante los 365 días del año, incluso en verano o sobre pieles bronceadas. Además, es totalmente compatible con neuromoduladores, ácido hialurónico e inductores de colágeno; únicamente respetaremos un margen prudencial de unos días tras la infiltración médica antes de aplicar calor en la zona."
+        },
+      ],
+      evidencia: []
+    }
+  },
+  'indiba-remodelacion-corporal': {
+    nombre: "Remodelación Corporal, Celulitis y Flacidez (INDIBA® Medical)",
+    imagen: imgProvisional,
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "INDIBA® (448 kHz), capacitivo y resistivo" },
+      { titulo: "Sesiones", valor: "de 15 a 20 sesiones" },
+      { titulo: "Duración", valor: "30 minutos aproximadamente" },
+      { titulo: "Frecuencia", valor: "de 1 a 3 veces por semana" },
+    ],
+    detalles: {
+      descripcion: "La radiofrecuencia médica INDIBA® (448 kHz) actúa directamente desde el interior de los tejidos mediante sus dos modos de aplicación —capacitivo y resistivo— para abordar de forma simultánea la pérdida de firmeza, la celulitis y las acumulaciones de grasa localizada sin dañar la piel.\n\nAl incrementar la temperatura interna de forma controlada y estimular el equilibrio eléctrico celular, INDIBA® reactiva la microcirculación, favorece el drenaje de líquidos y toxinas, facilita la movilización de los depósitos grasos y estimula intensamente a los fibroblastos para producir nuevo colágeno y elastina. El resultado es una piel más firme, lisa y compacta, con una mejora visible de la silueta y sin necesidad de reposo.\n\nPrincipales indicaciones:\n• Flacidez corporal en abdomen, brazos, cara interna de muslos, glúteos o rodillas (ideal también tras embarazos o pérdidas de peso).\n• Celulitis edematosa, blanda o fibrosa y mejora de la \"piel de naranja\".\n• Grasa localizada rebelde en abdomen, flancos, cartucheras o zona subglútea.\n• Complemento médico perfecto para potenciar y mantener los resultados de la mesoterapia lipolítica, los inductores de colágeno corporal o el control de peso médico.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Sirve para todo tipo de celulitis?",
+          respuesta: "Sí. Gracias a que permite regular la intensidad térmica y alternar los modos capacitivo y resistivo, adaptamos el tratamiento tanto a la celulitis blanda o edematosa (donde predomina la flacidez y la retención de líquidos) como a la celulitis fibrosa o compacta, ayudando a ablandar los nódulos y alisar la superficie de la piel."
+        },
+        {
+          pregunta: "¿Es un tratamiento doloroso o deja moratones?",
+          respuesta: "No. A diferencia de otros tratamientos corporales mecánicos o más invasivos, INDIBA® es completamente indoloro y muy agradable. Notarás un calor profundo y reconfortante en la zona tratada, sin hematomas, sin inflamación posterior y sin irritar la piel."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias para notar resultados?",
+          respuesta: "Desde las primeras sesiones se percibe una mejora en la textura, suavidad y ligereza de la zona gracias al efecto drenante y tensor inicial. Para conseguir una remodelación real del colágeno y una reducción visible de la celulitis o la flacidez, recomendamos protocolos personalizados de 15 a 20 sesiones (realizadas de 1 a 3 veces por semana), seguidos de sesiones mensuales de mantenimiento."
+        },
+        {
+          pregunta: "¿Cuánto dura cada sesión y qué tengo que hacer después?",
+          respuesta: "Cada sesión dura entre 30 minutos aproximadamente según la extensión de la zona a tratar. Al terminar puedes retomar tu rutina habitual o hacer deporte con total normalidad. Únicamente recomendamos mantener una buena hidratación diaria (beber agua) para favorecer la eliminación natural de líquidos y toxinas movilizados durante el tratamiento."
+        },
+        {
+          pregunta: "¿Se puede realizar en verano o combinar con otros tratamientos corporales?",
+          respuesta: "Totalmente. INDIBA® Medical es seguro durante todo el año, incluso en verano o sobre piel bronceada, ya que no produce fotosensibilidad ni agresión superficial. Además, es un aliado excelente en protocolos combinados junto con mesoterapia corporal o inductores de colágeno para acelerar y prolongar los resultados."
+        },
+      ],
+      evidencia: []
+    }
+  },
+  'indiba-drenaje-linfatico': {
+    nombre: "Drenaje Linfático y Retención de Líquidos (INDIBA® Medical)",
+    imagen: imgProvisional,
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "INDIBA® (448 kHz), modo subtérmico" },
+      { titulo: "Sesiones", valor: "de 4 a 8 sesiones" },
+      { titulo: "Frecuencia", valor: "1 o 2 veces por semana" },
+      { titulo: "Inicio del efecto", valor: "desde la primera sesión" },
+    ],
+    detalles: {
+      descripcion: "La radiofrecuencia médica INDIBA® (448 kHz) permite trabajar en modo subtérmico (bioestimulación sin generar calor excesivo) para activar de forma selectiva la microcirculación venosa y linfática desde el interior. Esta acción facilita la reabsorción del exceso de líquido retenido entre los tejidos y acelera la eliminación natural de toxinas y desechos metabólicos.\n\nA diferencia de un drenaje linfático manual convencional, la tecnología INDIBA® actúa simultáneamente sobre el tejido profundo y superficial, descongestionando la zona desde la primera sesión, aliviando la sensación de piernas cansadas y devolviendo ligereza y bienestar inmediato sin dañar los vasos sanguíneos.\n\nPrincipales indicaciones:\n• Retención de líquidos generalizada o localizada (piernas, tobillos, abdomen o brazos).\n• Sensación de piernas cansadas, pesadez o hinchazón al final del día o en épocas de calor.\n• Edema leve asociado a alteraciones circulatorias leves o cambios hormonales.\n• Descongestión y mejora del aspecto en celulitis edematosa.\n• Bienestar circulatorio tras viajes largos, periodos prolongados de pie o sedentarismo.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿En qué se diferencia el drenaje con INDIBA® de un drenaje linfático manual?",
+          respuesta: "Mientras que el drenaje manual actúa mediante maniobras externas sobre la piel, INDIBA® Medical combina el trabajo manual del profesional con una corriente bioestimulante de 448 kHz que actúa directamente sobre las células y los vasos profundos. Esto multiplica la eficacia del drenaje, acelera la reabsorción de líquidos y logra un alivio mucho más profundo y duradero desde la primera sesión."
+        },
+        {
+          pregunta: "¿Es un tratamiento seguro si tengo varices o mala circulación?",
+          respuesta: "Sí, precisamente porque trabajamos en modo subtérmico (bioestimulación bioeléctrica sin elevar la temperatura de forma agresiva). Esto permite activar el retorno venoso y linfático de manera completamente segura sin dilatar en exceso los vasos sanguíneos, resultando muy beneficioso para personas con pesadez en las piernas o tendencia a la retención de líquidos. (En caso de patología vascular compleja, siempre realizamos una valoración médica previa)."
+        },
+        {
+          pregunta: "¿Cómo se siente la sesión? ¿Es dolorosa?",
+          respuesta: "Es un procedimiento sumamente placentero, suave y relajante. Notarás una sensación térmica muy ligera y agradable mientras se trabaja la zona, saliendo de consulta con una sensación inmediata de ligereza y descanso en las piernas."
+        },
+        {
+          pregunta: "¿Cuántas sesiones son necesarias?",
+          respuesta: "Desde la primera sesión se nota una clara disminución de la hinchazón y la pesadez. Puede realizarse como sesión puntual cuando notes mayor retención de líquidos (por ejemplo, en verano o tras un viaje), o dentro de un bono de 4 a 8 sesiones (1 o 2 veces por semana) si buscas un efecto drenante sostenido y una mejora global de la circulación."
+        },
+        {
+          pregunta: "¿Qué debo hacer después del tratamiento?",
+          respuesta: "Puedes retomar tu vida diaria de inmediato. Únicamente recomendamos beber abundante agua durante las horas posteriores para facilitar que tu organismo elimine de forma natural todo el líquido movilizado durante la sesión."
+        },
+      ],
+      evidencia: []
+    }
+  },
+  'indiba-recuperacion-tisular': {
+    nombre: "Recuperación Tisular y Post-Tratamientos Médicos (INDIBA® Medical)",
+    imagen: imgProvisional,
+    descripcionBreve: '',
+    antesDespues: AD,
+    parametros: [
+      { titulo: "Tecnología", valor: "INDIBA® (448 kHz)" },
+      { titulo: "Sesiones", valor: "entre 4 y 10 sesiones" },
+      { titulo: "Planificación", valor: "en los días o semanas siguientes" },
+      { titulo: "Alivio", valor: "desde la primera sesión" },
+    ],
+    detalles: {
+      descripcion: "Tras un procedimiento médico o estético, el tejido necesita energía celular y buena microcirculación para repararse de forma ordenada. La radiofrecuencia médica INDIBA® (448 kHz) actúa directamente sobre los mecanismos naturales de reparación del organismo, estimulando el intercambio celular y la oxigenación de los tejidos sin generar estrés térmico sobre la zona tratada.\n\nEsto permite reducir de forma notable el edema, la inflamación y las molestias posteriores, acortando los tiempos de recuperación y acompañando el proceso de cicatrización para que los resultados finales sean más limpios, estables y armónicos.\n\nPrincipales indicaciones:\n• Recuperación tras tratamientos láser (como resurfacing o cirugía menor con láser CO2) o peelings médicos profundos.\n• Postoperatorio de cirugía estética o dermatológica\n• Reducción de inflamación y pequeños hematomas tras procedimientos médico-estéticos.\n• Apoyo a la cicatrización de heridas o cicatrices recientes en fase de remodelación.\n• Alivio de molestias o tensión tisular tras procedimientos corporales o de remodelación.",
+      ventajas: [],
+      faqs: [
+        {
+          pregunta: "¿Por qué utilizar INDIBA® después de un tratamiento médico o estético?",
+          respuesta: "Porque acelera los procesos fisiológicos de reparación de la piel y los tejidos profundos. Al mejorar el flujo sanguíneo y linfático local y estimular la actividad celular, ayuda a que la inflamación baje antes, los tejidos se calmen y la piel recupere su equilibrio con mayor comodidad."
+        },
+        {
+          pregunta: "¿Se puede aplicar sobre piel recién tratada o sensible?",
+          respuesta: "Sí, adaptando siempre la modalidad y la intensidad al estado exacto del tejido. En fases iniciales o sobre pieles sensibles o recién intervenidas trabajamos en modo subtérmico (sin calor excesivo), priorizando la bioestimulación celular y el drenaje de forma suave y segura, y reservando el calor más profundo para etapas posteriores según criterio médico."
+        },
+        {
+          pregunta: "¿Cuántas sesiones post-tratamiento se suelen recomendar?",
+          respuesta: "Depende del procedimiento realizado y de la respuesta individual de cada paciente. En muchos casos se pautan entre 4 a 10 sesiones distribuidas en los días o semanas siguientes al tratamiento principal, ajustando el ritmo según la evolución clínica."
+        },
+        {
+          pregunta: "¿Cuándo se empieza a notar el alivio?",
+          respuesta: "El efecto descongestivo y de alivio suele notarse desde la primera sesión, con menor sensación de tirantez, pesadez o inflamación local, facilitando una vuelta más cómoda a la rutina diaria."
+        },
+        {
+          pregunta: "¿Requiere valoración médica previa?",
+          respuesta: "Sí. Como en todo acto médico de Clínica Venencia, evaluamos previamente el estado de la piel o de la zona intervenida, el tiempo transcurrido desde el procedimiento y las pautas de cuidado indicadas para determinar el momento exacto y el protocolo más adecuado en tu caso."
+        },
+      ],
+      evidencia: []
+    }
+  },
+'rejuvenecimiento-manos': {
     nombre: 'Rejuvenecimiento de manos',
     tituloDescripcion: '¿Qué es el Rejuvenecimiento de Manos?',
     imagen: '/tratamientos/rejuvenecimiento-manos.jpeg',
@@ -2895,6 +3218,7 @@ export const indiceBusquedaGlobal = [
   { nombre: 'Esclerosis Vascular', slug: 'esclerosis-vascular', categoria: 'Corporales', palabrasClave: 'varices, arañas' },
   { nombre: 'Inductores de Colágeno Corporal', slug: 'inductores-corporales', categoria: 'Corporales', palabrasClave: 'flacidez corporal' },
   { nombre: 'Aumento de glúteos', slug: 'aumento-gluteos', categoria: 'Corporales', palabrasClave: 'gluteos, culo' },
+  { nombre: 'Tratamiento de Estrías', slug: 'tratamiento-estrias', categoria: 'Corporales', palabrasClave: 'estrias, estrias rojas, estrias blancas, frax, laser co2, IPL' },
   { nombre: 'Mesoterapia capilar', slug: 'mesoterapia-capilar', categoria: 'Capilares', palabrasClave: 'pelo, vitaminas pelo' },
   { nombre: 'Maderoterapia Corporal', slug: 'maderoterapia', categoria: 'Corporales', palabrasClave: 'maderoterapia, celulitis, masaje, madera, drenaje' },
   { nombre: 'Depilación Láser Médica', slug: 'depilacion-laser', categoria: 'Corporales', palabrasClave: 'depilacion, laser, vello, pelo' },
@@ -2914,10 +3238,17 @@ export const indiceBusquedaGlobal = [
   { nombre: 'Rosácea, Cuperosis y Rojeces (VL 555)', slug: 'rosacea-nordlys', categoria: 'Láser', palabrasClave: 'rosacea laser, cuperosis, rojeces, vascular' },
   { nombre: 'Rejuvenecimiento Light & Bright', slug: 'light-bright-nordlys', categoria: 'Láser', palabrasClave: 'light bright, rejuvenecimiento, frax, manchas' },
   { nombre: 'Resurfacing Facial No Ablativo (Frax)', slug: 'resurfacing-frax', categoria: 'Láser', palabrasClave: 'resurfacing, frax 1550, arrugas, rejuvenecimiento' },
-  { nombre: 'Cicatrices de Acné y Estrías (Frax)', slug: 'cicatrices-estrias-frax', categoria: 'Láser', palabrasClave: 'cicatrices laser, estrias, frax 1550, marcas' },
+  { nombre: 'Resurfacing Ablativo y Arrugas Profundas (Láser CO2 Fraccionado)', slug: 'resurfacing-ablativo-co2', categoria: 'Láser', palabrasClave: 'co2, laser co2, resurfacing, arrugas profundas, fotoenvejecimiento' },
+  { nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550 / CO2)', slug: 'cicatrices-estrias-frax', categoria: 'Láser', palabrasClave: 'cicatrices laser, estrias, frax 1550, marcas' },
   { nombre: 'Hemangiomas y Puntos Rubí', slug: 'hemangiomas-nordlys', categoria: 'Láser', palabrasClave: 'puntos rubi, hemangiomas, lunares rojos, vascular' },
+  { nombre: 'Eliminación de Lesiones Benignas y Cirugía Menor (Láser CO2 Quirúrgico)', slug: 'eliminacion-lesiones-benignas-co2', categoria: 'Láser', palabrasClave: 'co2, fibromas, acrocordones, queratosis, verrugas, xantelasmas' },
+  { nombre: 'Rejuvenecimiento Periocular y Blefaroplastia sin Cirugía (Láser CO2)', slug: 'rejuvenecimiento-periocular-co2', categoria: 'Láser', palabrasClave: 'co2, periocular, parpados, blefaroplastia, patas de gallo' },
   { nombre: 'Fotodepilación Médica (HR 600)', slug: 'depilacion-nordlys', categoria: 'Láser', palabrasClave: 'depilacion laser, vello, pelo, hr 600' },
-  { nombre: 'Tensado Cutáneo y Flacidez (Ultraformer - HIFU)', slug: 'tensado-cutaneo-hifu', categoria: 'Láser', palabrasClave: 'hifu, ultraformer, flacidez, tensado, lifting sin cirugia, smas, papada, cuello, arrugas' },
+  { nombre: 'Tensado Cutáneo y Flacidez Profunda (Ultraformer - HIFU)', slug: 'tensado-cutaneo-hifu', categoria: 'Láser', palabrasClave: 'hifu, ultraformer, flacidez, tensado, lifting sin cirugia, smas, papada, cuello, arrugas' },
+  { nombre: 'Rejuvenecimiento y Firmeza Facial (INDIBA® Medical)', slug: 'indiba-rejuvenecimiento-facial', categoria: 'Láser', palabrasClave: 'indiba, radiofrecuencia, firmeza facial, colageno, elastina' },
+  { nombre: 'Remodelación Corporal, Celulitis y Flacidez (INDIBA® Medical)', slug: 'indiba-remodelacion-corporal', categoria: 'Corporales', palabrasClave: 'indiba, radiofrecuencia, remodelacion, celulitis, flacidez, grasa localizada' },
+  { nombre: 'Drenaje Linfático y Retención de Líquidos (INDIBA® Medical)', slug: 'indiba-drenaje-linfatico', categoria: 'Corporales', palabrasClave: 'indiba, drenaje linfatico, retencion de liquidos, piernas cansadas' },
+  { nombre: 'Recuperación Tisular y Post-Tratamientos Médicos (INDIBA® Medical)', slug: 'indiba-recuperacion-tisular', categoria: 'Láser', palabrasClave: 'indiba, recuperacion tisular, postoperatorio, inflamacion, cicatrizacion' },
   { nombre: 'Rejuvenecimiento manos', slug: 'rejuvenecimiento-manos', categoria: 'Avanzados', palabrasClave: 'manos' },
   { nombre: 'Hiperhidrosis', slug: 'hiperhidrosis', categoria: 'Avanzados', palabrasClave: 'sudor, axilas' },
   { nombre: 'Sonrisa Gingival', slug: 'sonrisa-gingival', categoria: 'Avanzados', palabrasClave: 'encias, sonrisa' },
@@ -2992,6 +3323,9 @@ export const estructuraMenuTratamientos: MenuItem[] = [
       { nombre: 'Esclerosis Vascular (Eliminación de varices y arañas vasculares).', slug: 'esclerosis-vascular' },
       { nombre: 'Inductores de colágeno corporal (Firmeza y flacidez).', slug: 'inductores-corporales' },
       { nombre: 'Remodelación y aumento de glúteos con ácido hialurónico.', slug: 'aumento-gluteos' },
+      { nombre: 'Remodelación corporal, celulitis y flacidez (Radiofrecuencia Médica INDIBA®)', slug: 'indiba-remodelacion-corporal' },
+      { nombre: 'Drenaje Linfático con INDIBA® Medical', slug: 'indiba-drenaje-linfatico' },
+      { nombre: 'Tratamiento de Estrías', slug: 'tratamiento-estrias' },
       { nombre: 'Maderoterapia Corporal.', slug: 'maderoterapia' },
       { nombre: 'Depilación Láser Médica.', slug: 'depilacion-laser' },
       { nombre: 'Control de Peso Médico (GLP-1).', slug: 'control-peso-medico' }
@@ -3026,10 +3360,17 @@ export const estructuraMenuTratamientos: MenuItem[] = [
       { nombre: 'Rosácea, Cuperosis y Rojeces (VL 555).', slug: 'rosacea-nordlys' },
       { nombre: 'Rejuvenecimiento Global - Protocolo Light & Bright.', slug: 'light-bright-nordlys' },
       { nombre: 'Resurfacing Facial No Ablativo (Láser Frax).', slug: 'resurfacing-frax' },
-      { nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550).', slug: 'cicatrices-estrias-frax' },
+      { nombre: 'Resurfacing Ablativo y Arrugas Profundas (Láser CO2 Fraccionado).', slug: 'resurfacing-ablativo-co2' },
+      { nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550 / CO2).', slug: 'cicatrices-estrias-frax' },
       { nombre: 'Hemangiomas y Puntos Rubí (VL 555).', slug: 'hemangiomas-nordlys' },
+      { nombre: 'Eliminación de Lesiones Benignas y Cirugía Menor (Láser CO2 Quirúrgico).', slug: 'eliminacion-lesiones-benignas-co2' },
+      { nombre: 'Rejuvenecimiento Periocular y Blefaroplastia sin Cirugía (Láser CO2).', slug: 'rejuvenecimiento-periocular-co2' },
       { nombre: 'Fotodepilación Médica de Alta Precisión (HR 600).', slug: 'depilacion-nordlys' },
-      { nombre: 'Tensado Cutáneo y Flacidez (Ultraformer - HIFU)', slug: 'tensado-cutaneo-hifu' },
+      { nombre: 'Tensado Cutáneo y Flacidez Profunda (Ultraformer - HIFU)', slug: 'tensado-cutaneo-hifu' },
+      { nombre: 'Rejuvenecimiento y Firmeza Facial (INDIBA® Medical).', slug: 'indiba-rejuvenecimiento-facial' },
+      { nombre: 'Remodelación Corporal, Celulitis y Flacidez (INDIBA® Medical).', slug: 'indiba-remodelacion-corporal' },
+      { nombre: 'Drenaje Linfático y Retención de Líquidos (INDIBA® Medical).', slug: 'indiba-drenaje-linfatico' },
+      { nombre: 'Recuperación Tisular y Post-Tratamientos Médicos (INDIBA® Medical).', slug: 'indiba-recuperacion-tisular' },
     ]
   },
   {
@@ -3111,6 +3452,9 @@ export const tratamientosDB: Record<string, CategoriaData> = {
       { nombre: 'Esclerosis Vascular (Eliminación de varices y arañas vasculares).', subtitulo: 'Salud Vascular', slug: 'esclerosis-vascular', imagen: '/tratamientos/esclerosis-vascular.jpeg' },
       { nombre: 'Inductores de colágeno corporal (Firmeza y flacidez).', subtitulo: 'Firmeza Corporal', slug: 'inductores-corporales', imagen: '/tratamientos/inductores-colageno.jpg' },
       { nombre: 'Remodelación y aumento de glúteos con ácido hialurónico.', subtitulo: 'Armonización Corporal', slug: 'aumento-gluteos', imagen: '/tratamientos/aumento-gluteos.jpg' },
+      { nombre: 'Remodelación corporal, celulitis y flacidez (Radiofrecuencia Médica INDIBA®)', subtitulo: 'Radiofrecuencia Médica', slug: 'indiba-remodelacion-corporal', imagen: imgProvisional },
+      { nombre: 'Drenaje Linfático con INDIBA® Medical', subtitulo: 'Drenaje Linfático', slug: 'indiba-drenaje-linfatico', imagen: imgProvisional },
+      { nombre: 'Tratamiento de Estrías', subtitulo: 'Tratamiento Médico', slug: 'tratamiento-estrias', imagen: imgProvisional },
       { nombre: 'Maderoterapia Corporal.', subtitulo: 'Remodelación y Drenaje', slug: 'maderoterapia', imagen: '/tratamientos/maderoterapia.jpeg' },
       { nombre: 'Depilación Láser Médica.', subtitulo: 'Láser de Alta Potencia', slug: 'depilacion-laser', imagen: '/tratamientos/corp-depilacion-laser.jpeg' },
       { nombre: 'Control de Peso Médico (GLP-1).', subtitulo: 'Pérdida de Grasa Sostenible', slug: 'control-peso-medico', imagen: '/tratamientos/pesoglp1.jpeg' }
@@ -3145,10 +3489,17 @@ export const tratamientosDB: Record<string, CategoriaData> = {
       { nombre: 'Rosácea, Cuperosis y Rojeces (VL 555).', subtitulo: 'Control Vascular', slug: 'rosacea-nordlys', imagen: '/tratamientos/rosacea-cuperosis-rojeces.jpeg' },
       { nombre: 'Rejuvenecimiento Global - Protocolo Light & Bright.', subtitulo: 'Luminosidad Extrema', slug: 'light-bright-nordlys', imagen: '/tratamientos/laser-fotorejuvenecimiento-global.jpeg'},
       { nombre: 'Resurfacing Facial No Ablativo (Láser Frax).', subtitulo: 'Renovación Celular', slug: 'resurfacing-frax', imagen: '/tratamientos/laser-resurfacing-facial.jpeg' },
-      { nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550).', subtitulo: 'Alisado Dérmico', slug: 'cicatrices-estrias-frax', imagen: '/tratamientos/laser-cicatrices-acne.jpeg' },
+      { nombre: 'Resurfacing Ablativo y Arrugas Profundas (Láser CO2 Fraccionado).', subtitulo: 'CO2 Fraccionado', slug: 'resurfacing-ablativo-co2', imagen: '/clinica/CO2.jpg' },
+      { nombre: 'Cicatrices de Acné, Atróficas y Estrías (Láser Frax 1550 / CO2).', subtitulo: 'Alisado Dérmico', slug: 'cicatrices-estrias-frax', imagen: '/tratamientos/laser-cicatrices-acne.jpeg' },
       { nombre: 'Hemangiomas y Puntos Rubí (VL 555).', subtitulo: 'Eliminación Vascular', slug: 'hemangiomas-nordlys', imagen: '/tratamientos/hemangiomaspuntosrubi.jpeg' },
+      { nombre: 'Eliminación de Lesiones Benignas y Cirugía Menor (Láser CO2 Quirúrgico).', subtitulo: 'CO2 Quirúrgico', slug: 'eliminacion-lesiones-benignas-co2', imagen: '/clinica/CO2.jpg' },
+      { nombre: 'Rejuvenecimiento Periocular y Blefaroplastia sin Cirugía (Láser CO2).', subtitulo: 'Rejuvenecimiento Periocular', slug: 'rejuvenecimiento-periocular-co2', imagen: '/clinica/CO2.jpg' },
       { nombre: 'Fotodepilación Médica de Alta Precisión (HR 600).', subtitulo: 'Eliminación Definitiva', slug: 'depilacion-nordlys', imagen: '/tratamientos/fotodepilacion.jpeg' },
-      { nombre: 'Tensado Cutáneo y Flacidez (Ultraformer - HIFU).', subtitulo: 'Lifting sin Cirugía', slug: 'tensado-cutaneo-hifu', imagen: '/clinica/hifu.jpg' },
+      { nombre: 'Tensado Cutáneo y Flacidez Profunda (Ultraformer - HIFU).', subtitulo: 'Lifting sin Cirugía', slug: 'tensado-cutaneo-hifu', imagen: '/clinica/hifu.jpg' },
+      { nombre: 'Rejuvenecimiento y Firmeza Facial (INDIBA® Medical).', subtitulo: 'Radiofrecuencia Médica', slug: 'indiba-rejuvenecimiento-facial', imagen: imgProvisional },
+      { nombre: 'Remodelación Corporal, Celulitis y Flacidez (INDIBA® Medical).', subtitulo: 'Radiofrecuencia Médica', slug: 'indiba-remodelacion-corporal', imagen: imgProvisional },
+      { nombre: 'Drenaje Linfático y Retención de Líquidos (INDIBA® Medical).', subtitulo: 'Drenaje Linfático', slug: 'indiba-drenaje-linfatico', imagen: imgProvisional },
+      { nombre: 'Recuperación Tisular y Post-Tratamientos Médicos (INDIBA® Medical).', subtitulo: 'Recuperación Tisular', slug: 'indiba-recuperacion-tisular', imagen: imgProvisional },
     ]
   },
   'Tratamientos Avanzados': {

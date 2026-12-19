@@ -198,7 +198,6 @@ export default function ClinicaPage() {
             <div className="relative aspect-square md:aspect-[4/5] bg-brand-soft shadow-sm overflow-hidden order-5 md:order-6">
                <Image src="/clinica/CO2.jpg" alt="Láser CO2 FIRE-Xel" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover mix-blend-multiply opacity-90" />
             </div>
-            {/* ULTRAFORMER HIFU */}
             <div className="relative aspect-square md:aspect-[4/5] bg-brand-soft shadow-sm overflow-hidden order-7">
                <Image src="/clinica/hifu.jpg" alt="Equipo Ultraformer HIFU" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover mix-blend-multiply opacity-90" />
             </div>
@@ -213,6 +212,22 @@ export default function ClinicaPage() {
                 <p>- Compactación sin tiempo de baja: Aporta firmeza, densidad y prevención de la flacidez respetando la capa externa de la piel y permitiendo una reincorporación inmediata.</p>
                 <p>- Garantía médica: Equipamiento de alta precisión médica con certificación FDA y Marcado CE Europeo.</p>
               </div>
+            </div>
+            {/* INDIBA MEDICAL */}
+            <div className="space-y-6 order-10 md:order-9">
+              <h3 className="text-2xl font-serif text-brand-dark border-b border-brand-sand/30 pb-4">Radiofrecuencia Médica (INDIBA® Medical)</h3>
+              <p className="text-brand-dark/80 font-light leading-relaxed">
+                Sistema médico de radiofrecuencia monopolar capacitiva y resistiva (448 kHz) de referencia internacional para la bioestimulación, regeneración tisular y remodelación corporal y facial:
+              </p>
+              <div className="space-y-3 text-sm font-light text-brand-dark/70 pt-2">
+                <p>- Bioestimulación y neocolagenesis: Activa el metabolismo celular y la microcirculación a nivel profundo, estimulando la síntesis natural de colágeno y elastina para combatir la flacidez facial y corporal.</p>
+                <p>- Recuperación post-procedimiento: Acelera la reparación tisular y reduce el edema y la inflamación, siendo el aliado ideal para potenciar resultados y acortar tiempos de recuperación tras cirugías o tratamientos médicos invasivos.</p>
+                <p>- Remodelación y drenaje: Mejora la oxigenación de los tejidos y favorece el drenaje linfático, tratando eficazmente la celulitis, la retención de líquidos y la grasa localizada sin dañar el tejido.</p>
+                <p>- Garantía médica: Tecnología patentada respaldada por amplia evidencia clínica y Marcado CE Médico Europeo, segura para todo tipo de pieles y aplicable durante todo el año.</p>
+              </div>
+            </div>
+            <div className="relative aspect-square md:aspect-[4/5] bg-brand-soft shadow-sm overflow-hidden order-9 md:order-10">
+               <Image src="/textura-piel.webp" alt="Imagen provisional para la tarjeta de INDIBA Medical" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover mix-blend-multiply opacity-90" />
             </div>
           </div>
         </section>

@@ -7,6 +7,51 @@ import { tratamientosData, generarTratamientoPorDefecto } from '@/data/db';
 
 type TabType = 'descripcion' | 'ventajas' | 'faqs' | 'evidencia';
 
+function renderDescripcionBlock(parrafo: string, index: number) {
+  const elementos: React.ReactNode[] = [];
+  let texto: string[] = [];
+  let items: { marcador: string; texto: string }[] = [];
+
+  const guardarTexto = () => {
+    if (texto.length > 0) {
+      elementos.push(<p key={`${index}-p-${elementos.length}`}>{texto.join(' ')}</p>);
+      texto = [];
+    }
+  };
+
+  const guardarLista = () => {
+    if (items.length > 0) {
+      elementos.push(
+        <ul key={`${index}-ul-${elementos.length}`} className="w-full list-none space-y-2.5 text-left">
+          {items.map((item, itemIndex) => (
+            <li key={itemIndex} className="flex items-start gap-2.5">
+              <span aria-hidden="true" className="shrink-0 text-brand-terra">{item.marcador}</span>
+              <span>{item.texto}</span>
+            </li>
+          ))}
+        </ul>
+      );
+      items = [];
+    }
+  };
+
+  for (const linea of parrafo.split('\n')) {
+    const item = linea.match(/^\s*([-•])\s+(.*)$/);
+    if (item) {
+      guardarTexto();
+      items.push({ marcador: item[1] === '-' ? '–' : '•', texto: item[2] });
+    } else {
+      guardarLista();
+      texto.push(linea);
+    }
+  }
+
+  guardarTexto();
+  guardarLista();
+
+  return <React.Fragment key={index}>{elementos}</React.Fragment>;
+}
+
 export default function TratamientoPage() {
   const params = useParams();
   const slug = params?.slug as string;
@@ -59,9 +104,7 @@ export default function TratamientoPage() {
               <div className="max-w-3xl mx-auto text-center space-y-6">
                 <h3 className="text-2xl font-serif text-brand-dark mb-6">{tratamiento.tituloDescripcion || "Protocolo Médico"}</h3>
                 <div className="space-y-4 text-brand-dark/80 leading-relaxed text-lg text-left md:text-center">
-                  {tratamiento.detalles.descripcion.split('\n\n').map((parrafo, index) => (
-                    <p key={index}>{parrafo}</p>
-                  ))}
+                  {tratamiento.detalles.descripcion.split('\n\n').map(renderDescripcionBlock)}
                 </div>
               </div>
               <div className="flex flex-wrap justify-center gap-8 border-t border-brand-sand/30 pt-12">

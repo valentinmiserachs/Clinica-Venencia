@@ -45,7 +45,7 @@ export default function Contacto() {
             {/* Horarios */}
             <div>
               <h3 className="text-xs uppercase tracking-widest text-brand-terra mb-2">Horario</h3>
-              <p className="font-serif text-lg text-brand-dark">9:00-20:00hs</p>
+              <p className="font-serif text-lg text-brand-dark">10:00-20:00hs</p>
               <p className="font-light text-sm text-brand-dark/70 mt-1">Atención exclusiva bajo cita previa para garantizar la máxima privacidad.</p>
             </div>
 
